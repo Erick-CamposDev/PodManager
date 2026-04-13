@@ -1,0 +1,16 @@
+{
+  "name": "podcast-management",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start:ts": ""
+  },
+  "keywords": [],
+  "author": "Erick Campos",
+  "license": "MIT",
+  "description": "Project about podcast management",
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
