@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start:ts": "npx tsx src/index.ts",
+    "start:dev": "npx tsx src/server.ts",
     "build": "npx tsc"
   },
   "keywords": [],
@@ -11,6 +11,7 @@
   "license": "MIT",
   "description": "Project about podcast management",
   "devDependencies": {
+    "tsup": "^8.5.1",
     "tsx": "^4.21.0",
     "typescript": "^6.0.2"
   }
