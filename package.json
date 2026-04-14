@@ -5,7 +5,8 @@
   "scripts": {
     "start:dev": "tsx src/server.ts",
     "wtach:dev": "tsx --watch src/server.ts",
-    "build": "npx tsc"
+    "build": "tsup src",
+    "start:build": "npm run build && node dist/server.js "
   },
   "keywords": [],
   "author": "Erick Campos",
