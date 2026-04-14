@@ -1,3 +1,19 @@
-const msg: string = "hello world!";
+import * as http from "http";
+import getEpisodesList from "./controllers/podcasts-controllers";
 
-console.log(msg);
+const server = http.createServer(
+  async (
+    req: http.IncomingMessage,
+    res: http.ServerResponse<http.IncomingMessage>,
+  ) => {
+    if (req.method === "GET") {
+      getEpisodesList(req, res);
+    }
+  },
+);
+
+const port = process.env.PORT || 3821;
+
+server.listen(port, () => {
+  console.log(`SERVIDOR RODANDO NA PORTA ${port}`);
+});
