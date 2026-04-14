@@ -3,16 +3,17 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start:dev": "tsx src/server.ts",
-    "wtach:dev": "tsx --watch src/server.ts",
+    "start:dev": "tsx --env-file=.env src/server.ts",
+    "watch:dev": "tsx --env-file=.env --watch  src/server.ts",
     "build": "tsup src",
-    "start:build": "npm run build && node dist/server.js "
+    "start:build": "npm run build && node --env-file=.env dist/server.js "
   },
   "keywords": [],
   "author": "Erick Campos",
   "license": "MIT",
   "description": "Project about podcast management",
   "devDependencies": {
+    "@types/node": "^25.6.0",
     "tsup": "^8.5.1",
     "tsx": "^4.21.0",
     "typescript": "^6.0.2"
