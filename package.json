@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start:dev": "npx tsx src/server.ts",
+    "start:dev": "tsx src/server.ts",
+    "wtach:dev": "tsx --watch src/server.ts",
     "build": "npx tsc"
   },
   "keywords": [],
