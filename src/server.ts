@@ -7,7 +7,7 @@ const server = http.createServer(
     res: http.ServerResponse<http.IncomingMessage>,
   ) => {
     if (req.method === "GET") {
-      getEpisodesList(req, res);
+      await getEpisodesList(req, res);
     }
   },
 );
