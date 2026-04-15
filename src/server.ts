@@ -1,14 +1,22 @@
 import * as http from "http";
-import getEpisodesList from "./controllers/podcasts-controllers";
+import {
+  getEpisodesList,
+  getFilteredEpisodesList,
+} from "./controllers/podcasts-controllers";
 
 const server = http.createServer(
   async (
     req: http.IncomingMessage,
     res: http.ServerResponse<http.IncomingMessage>,
   ) => {
-    if (req.method === "GET") {
+    const [baseUrl, queryString] = req.url?.split("?") ?? ["", ""];
+
+    if (req.method === "GET" && req.url === "/api/list") {
       await getEpisodesList(req, res);
     }
+
+    if (req.method === "GET" && req.url === "/api/filteredEpisodes")
+      await getFilteredEpisodesList(req, res);
   },
 );
 
