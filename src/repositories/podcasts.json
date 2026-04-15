@@ -1,0 +1,42 @@
+[
+  {
+    "podcast": "flow",
+    "episode": "FÁBIO AKITA - #588",
+    "videoId": "4c7pbOxYn_A",
+    "thumbnail": "https://i.ytimg.com/vi/4c7pbOxYn_A/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=4c7pbOxYn_A&pp=ygUMZmxvdyBwb2RjYXN0",
+    "categories": ["tecnologia", "emprego"]
+  },
+  {
+    "podcast": "flow",
+    "episode": "FELIPE NETO - #545",
+    "videoId": "9k2z8c3n5p1",
+    "thumbnail": "https://i.ytimg.com/vi/9k2z8c3n5p1/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=9k2z8c3n5p1",
+    "categories": ["entretenimento", "redes sociais"]
+  },
+  {
+    "podcast": "flow",
+    "episode": "LEX FRIDMAN - #600",
+    "videoId": "5m7n9o2r4t6",
+    "thumbnail": "https://i.ytimg.com/vi/5m7n9o2r4t6/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=5m7n9o2r4t6",
+    "categories": ["tecnologia", "IA", "filosofia"]
+  },
+  {
+    "podcast": "nerdcast",
+    "episode": "HISTÓRIA DA MARVEL - #612",
+    "videoId": "3x4v5w6y7z8",
+    "thumbnail": "https://i.ytimg.com/vi/3x4v5w6y7z8/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=3x4v5w6y7z8",
+    "categories": ["cinema", "quadrinhos", "entretenimento"]
+  },
+  {
+    "podcast": "nerdcast",
+    "episode": "GAMES INDIE - #598",
+    "videoId": "2a3b4c5d6e7",
+    "thumbnail": "https://i.ytimg.com/vi/2a3b4c5d6e7/maxresdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=2a3b4c5d6e7",
+    "categories": ["games", "indie", "dev"]
+  }
+]
