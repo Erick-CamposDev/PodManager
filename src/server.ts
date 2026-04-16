@@ -13,10 +13,14 @@ const server = http.createServer(
 
     if (req.method === "GET" && req.url === "/api/list") {
       await getEpisodesList(req, res);
+      return;
     }
-
-    if (req.method === "GET" && req.url === "/api/filteredEpisodes")
+    if (req.method === "GET" && req.url === `${baseUrl}?${queryString}`) {
       await getFilteredEpisodesList(req, res);
+      return;
+    }
+    res.writeHead(404, { "content-type": "plain-text" });
+    res.end("ERRO: NÃO FOI ENCONTRADO!");
   },
 );
 
