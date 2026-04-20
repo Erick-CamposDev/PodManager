@@ -3,6 +3,7 @@ import {
   getEpisodesList,
   getFilteredEpisodesList,
 } from "./controllers/podcasts-controllers";
+import { Routes } from "./routes/routes";
 
 const server = http.createServer(
   async (
@@ -11,11 +12,14 @@ const server = http.createServer(
   ) => {
     const [baseUrl, queryString] = req.url?.split("?") ?? ["", ""];
 
-    if (req.method === "GET" && req.url === "/api/list") {
+    if (req.method === "GET" && req.url === Routes.LIST) {
       await getEpisodesList(req, res);
       return;
     }
-    if (req.method === "GET" && req.url === `${baseUrl}?${queryString}`) {
+    if (
+      req.method === "GET" &&
+      req.url === `${Routes.EPISODES}?${queryString}`
+    ) {
       await getFilteredEpisodesList(req, res);
       return;
     }
@@ -24,7 +28,7 @@ const server = http.createServer(
   },
 );
 
-const port = process.env.PORT || 3821;
+const port = process.env.PORT;
 
 server.listen(port, () => {
   console.log(`SERVIDOR RODANDO NA PORTA ${port}`);
