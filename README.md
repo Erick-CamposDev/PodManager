@@ -50,7 +50,7 @@ Antes de começar, você precisa ter instalado:
 ## 📥 Instalação
 
 ```bash
-git clone https://github.com/seu-usuario/podcast-management-api.git
+git clone https://github.com/seu-usuario/PodManager.git
 
 cd podcast-management-api
 
