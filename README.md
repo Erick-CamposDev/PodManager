@@ -16,7 +16,7 @@ Projeto desenvolvido como prática no curso **"Jornada para o Futuro - Node JS"*
 ![License](https://img.shields.io/badge/license-MIT-orange)
 ![Node](https://img.shields.io/badge/node-%3E%3D18-blue)
 ![TypeScript](https://img.shields.io/badge/typescript-5.x-blue)
-![Status](https://img.shields.io/badge/status-em%20Concluido-green)
+![Status](https://img.shields.io/badge/status%20Concluido-green)
 
 ---
 
@@ -43,7 +43,7 @@ Projeto desenvolvido como prática no curso **"Jornada para o Futuro - Node JS"*
 Antes de começar, você precisa ter instalado:
 
 - Node.js (>= 18)
-- npm ou yarn
+- npm
 
 ---
 
