@@ -1,4 +1,4 @@
-# 🎙️ Podcast Management API
+# 🎙️ PodManager API
 
 API REST simples e eficiente para gerenciamento e filtragem de episódios de podcasts, desenvolvida com **Node.js** e **TypeScript**, sem uso de frameworks.
 
